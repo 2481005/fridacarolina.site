@@ -3,9 +3,433 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Rumah Pendidikan: Ruang Kolaborasi untuk Pendidikan Bermutu</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="icon" href="img/favicon.ico" type="image/ico" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
 </head>
-<body>
-    <h1>Frida Carolina Purba</h1>
+
+<body class="bg-gray-50">
+    
+    <header class="w-full bg-white flex items-center justify-between px-6 py-3 shadow-sm fixed top-0 left-0">
+        <div class="flex items-center gap-2">
+            <img class="w-23" src="img/Logo Rumah Pendidikan.png" alt="Logo Rumah Pendidikan">
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='Aboutme.html'" 
+                class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                About Me
+            </button>
+
+            <button onclick="window.location.href='https://unai.edu/'"
+                class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                UNAI
+            </button>
+        </div>
+
+        <div class="w-1/2 flex items-center border border-gray-300 rounded-lg px-3 py-2">
+            <input type="text" placeholder="Contoh: Pembelajaran, Panduan, dsb..."
+                class="w-full outline-none text-sm">
+            <i class="fa-solid fa-magnigying-glass text-gray-600 cursor-pointer"></i>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='https://fti.unai.edu'"
+                class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                FTI UNAI
+            </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='Contactus.html'"
+                class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                Contact Us
+            </button>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button onclick="window.location.href='Posts.html'"
+                class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                Posts
+            </button>
+        </div>
+
+        <div class="flex items-center gap-6">
+            <i class="fa-regular fe-circle-question text-xl cursor-pointer"></i>
+            <i class="fa-solid fa-border-all text-xl cursor-pointer"></i>
+            <button class="bg-gray-900 text-white px-4 py-2 rounded-lg text-sm font-semibold">
+                Masuk
+            </button>
+        </div>
+
+    </header>
+
+    <div class="swiper mySwiper mt-24 px-6 relative">
+
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img src="img/Pic 1 Ruang GTK.jpg" class="rounded-lg w-full">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/Pic 2 Lihat Selengkapnya.jpg" class="rounded-lg w-full">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/Pic 3 Jelajahi Praktik Baik.png" class="rounded-lg w-full">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/Pic 4 Aktivkan 2sv.png" class="rounded-lg w-full">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="img/Pic 5 Tonton disini.jpg" class="rounded-lg w-full">
+        </div>
+    </div>
+
+    <div class="swiper-pagination relative -bottom-6 flex justify-center"></div>
+
+    <div class="swiper-button-next !text-black"></div>
+    <div class="swiper-button-prev !text-black"></div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+var swiper = new Swiper(".mySwiper", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 30,
+    centeredSlides: true,
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+    },
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+});
+</script>
+
+
+<section class="w-full max-w-8xl mx-auto mt-16 px-6">
+    <h2 class="text-center text-3xl font-semibold mb-7">
+        Sejuta Ruang di Rumah Pendidikan
+    </h2>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 place-items-center">
+        
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/RUANG_GTK.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang GTK</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_MURID_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Murid</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_SEKOLAH_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Sekolah</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_BAHASA_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Bahasa</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_PEMERINTAH_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Pemerintah</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_MITRA_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Mitra</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_PUBLIK_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Publik</p>
+        </div>
+
+        <div class="bg-gray-50 shadow-md rounded-2xl p-6 w-40 flex flex-col items-center hover:shadow-xl transition">
+            <img src="img/ICON_RUANG_ORANG_TUA_COLOUR2x.png" class="w-14 mx-auto">
+            <p class="font-medium text-gray-800 text-center">Ruang Orang Tua</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="w-full bg-white mt-16 px-6 py-12 rounded-3xl shadow-lg">
+    <div class="relative overflow-hidden rounded-2xl">
+        <img src="img/bg-tentang-rumah-pendidikan.webp" alt="Semangat Rumah Pendidikan" class="w-full h-64 object-cover">
+
+        <div class="absolute inset-0 flex items-center justify-center p-6 py-8">
+            <div class="bg-white rounded-3xl p-8 max-w-4xl w-full text-center shadow-xl">
+                <div class="absolute -left-12 -top-12 w-32 h-32 bg-blue-50 rounded-full opacity-50"></div>
+                <div class="absolute -right-12 -bottom-12 w-32 h-32 bg-blue-50 rounded-full opacity-50"></div>
+
+                <h3 class="text-blue-600 font-medium mb-2">Semangat Rumah Pendidikan</h3>
+                <p class="text-xl font-semibold mb-6">
+                    Rumah Pendidikan berkomitmen untuk menjadi pusat ruang kolaborasi bagi siswa, guru, orang tua, hingga pemerintah daerah
+                </p>
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition">
+                    Pelajari Selengkapnya
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="w-full max-w-8xl mx-auto mt-16 px-6">
+    <h2 class="text-center text-3xl font-semibold mb-7">
+        Layanan Unggulan di Rumah Pendidikan
+    </h2>
+
+    <div class="swiper mySwiperServices relative">
+        <div class="swiper-wrapper">
+
+            
+            <div class="swiper-slide">
+                <div class="bg-white rounded-xl shadow-lg p-6 h-full flex flex-col justify-between">
+                    <img src="img/Rapor Pendidikan Daerah.png" alt="Layanan Unggulan 1" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Rapor Pendidikan Daerah</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Sistem evaluasi dan pemetaan mutu pendidikan daerah
+                        </p>
+                        <a href="#" class="text-blue-600 text-sm font-medium hover:underline">Pelajari Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="swiper-slide">
+                <div class="bg-white rounded-xl shadow-lg p-6 h-full flex flex-col justify-between">
+                    <img src="img/Portal Satu Data Kemendikdasmen.png" alt="Layanan Unggulan 2" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Portal Satu Data Kemendikdasmen</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Data Resmi Pendidikan dan kebahasaan dalam satu.
+                        </p>
+                        <a href="#" class="text-blue-600 text-sm font-medium hover:underline">Pelajari Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="swiper-slide">
+                <div class="bg-white rounded-xl shadow-lg p-6 h-full flex flex-col justify-between">
+                    <img src="img/Pendidikan Jarak Jauh.png" alt="Layanan Unggulan 3" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Pendidikan Jarak Jauh</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Akses Pembelajaran Jenjang Pendidikan menengah secara daring dari mana saja.
+                        </p>
+                        <a href="#" class="text-blue-600 text-sm font-medium hover:underline">Pelajari Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="swiper-slide">
+                <div class="bg-white rounded-xl shadow-lg p-6 h-full flex flex-col justify-between">
+                    <img src="img/Sumber Belajar.png" alt="Layanan Unggulan 4" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Sumber Belajar</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Portal pembelajaran digital interaktif untuk semua jenjang.
+                        </p>
+                        <a href="#" class="text-blue-600 text-sm font-medium hover:underline">Pelajari Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="swiper-button-prev !text-black !bg-white !w-12 !h-12 !border !border-gray-300 !rounded-full !flex !items-center !justify-center !shadow-md"></div>
+        <div class="swiper-button-next !text-black !bg-white !w-12 !h-12 !border !border-gray-300 !rounded-full !flex !items-center !justify-center !shadow-md"></div>
+
+        <div class="swiper-pagination relative -bottom-6 flex justify-center"></div>
+    </div>
+</section>
+
+<script>
+var swiperServices = new Swiper(".mySwiperServices", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    centeredSlides: true,
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        type: 'bullets',
+        bulletClass: 'swiper-pagination-bullet',
+        bulletActiveClass: 'swiper-pagination-bullet-active',
+    },
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+        640: {
+            slidesPerView: 2,
+            spaceBetween: 20,
+        },
+        1024: {
+            slidesPerView: 3,
+            spaceBetween: 30,
+        },
+        1280: {
+            slidesPerView: 4,
+            spaceBetween: 30,
+        },
+    },
+});
+</script>
+
+<section class="w-full bg-blue-50 py-16 mt-16">
+    <div class="max-w-8xl mx-auto px-6">
+        <h2 class="text-center text-2xl font-semibold mb-2">
+            Siapa saja yang sudah memanfaatkan kemudahan kolaborasi di Rumah Pendidikan?
+        </h2>
+        <p class="text-center text-gray-600 mb-10">Simak perjalanan mereka</p>
+
+        <div class="swiper mySwiperTestimonials relative">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <div class="bg-white rounded-xl shadow-lg p-8 max-w-3xl mx-auto">
+                        <div class="text-blue-500 text-4xl mb-4">“</div>
+                        <p class="text-gray-700 text-base leading-relaxed mb-6">
+                            "Rumah Pendidikan merupakan gagasan yang sangat menarik dan terdepan untuk perkembangan zaman terkini. Di mana pergeseran paradigma baru, pendidikan tidak hanya sekedar di dalam kelas tapi juga bisa di ruang keluarga dan masyarakat."
+                        </p>
+                        <hr class="border-gray-300 mb-4">
+                        <div>
+                            <p class="font-bold text-gray-800">Arham, S.Pd., M.Pd</p>
+                            <p class="text-gray-500 text-sm">Kepala Sekolah SD INPRES 33 Birobuli, Palu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-white rounded-xl shadow-lg p-8 max-w-3xl mx-auto">
+                        <div class="text-blue-500 text-4xl mb-4">“</div>
+                        <p class="text-gray-700 text-base leading-relaxed mb-6">
+                            "Kami menyambut baik dengan adanya rumah pendidikan ini sebagai langkah strategis Kemendikdasmen terutama memperluas akses pendidikan dan pemerataan mutu pendidikan. Karena diharapkan dengan adanya Rumdik ini sebagai salah satu langkah pendidikan yang Responsif, Akuntabel, Melayani, Adaptif, dan Harmonis. Semoga menjadi langkah terbaik untuk Indonesia maju."
+                        </p>
+                        <hr class="border-gray-300 mb-4">
+                        <div>
+                            <p class="font-bold text-gray-800">Dr. Firman Oktora, S.Si, M.PD.</p>
+                            <p class="text-gray-500 text-sm">Kabalaitekkomdik Jawa Barat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="bg-white rounded-xl shadow-lg p-8 max-w-3xl mx-auto">
+                        <div class="text-blue-500 text-4xl mb-4">“</div>
+                        <p class="text-gray-700 text-base leading-relaxed mb-6">
+                            "Menurut saya Rumah Pendidikan sangat keren dan sangat membantu. Karena bagi saya murid kelas 6, Rumah Pendidikan bisa membantu dalam belajar dengan simpel, praktis, dan bisa mempelajari berbagai macam hal dalam satu platform, jadi sangat membantu."
+                        </p>
+                        <hr class="border-gray-300 mb-4">
+                        <div>
+                            <p class="font-bold text-gray-800">Alena</p>
+                            <p class="text-gray-500 text-sm">Pelajar Gen KiHajar</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-prev !text-black !bg-white !w-12 !h-12 !border !border-gray-300 !rounded-full !flex !items-center !justify-center !shadow-md"></div>
+            <div class="swiper-button-next !text-black !bg-white !w-12 !h-12 !border !border-gray-300 !rounded-full !flex !items-center !justify-center !shadow-md"></div>
+
+            <div class="swiper-pagination relative -bottom-6 flex justify-center"></div>
+        </div>
+    </div>
+</section>
+
+<script>
+var swiperTestimonials = new Swiper(".mySwiperTestimonials", {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    centeredSlides: true,
+    pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+        type: 'bullets',
+        bulletClass: 'swiper-pagination-bullet',
+        bulletActiveClass: 'swiper-pagination-bullet-active',
+    },
+    navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+    },
+    breakpoints: {
+        // When window width is >= 640px
+        640: {
+            slidesPerView: 1,
+            spaceBetween: 30,
+        },
+        // When window width is >= 1024px
+        1024: {
+            slidesPerView: 1,
+            spaceBetween: 40,
+        },
+    },
+});
+</script>
+
+<footer class="bg-gray-900 text-white py-12 px-6 mt-16 rounded-t-xl">
+    <div class="max-w-8xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <div class="flex items-start space-x-4">
+            <img src="img/Tut Wuri Handayani.png" alt="Logo Kementerian Pendidikan Dasar dan Menengah" class="w-20 h-20">
+            <div>
+                <h3 class="font-semibold mb-2">Kementerian Pendidikan Dasar dan Menengah</h3>
+                <p class="text-sm text-gray-300">
+                    Kompleks Kementerian Pendidikan dan Kebudayaan, Senayan, Jakarta<br>
+                    Pusat 10270
+                </p>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Navigasi</h3>
+            <ul class="space-y-2 text-sm">
+                <li><a href="#" class="text-gray-300 hover:text-white transition">Formulir Bantuan Rumah Pendidikan</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-white transition">Syarat & Ketentuan</a></li>
+                <li><a href="#" class="text-gray-300 hover:text-white transition">Kebijakan Privasi</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Unduh Aplikasi Rumah Pendidikan</h3>
+            <div class="flex space-x-4">
+                <a href="#" class="block">
+                    <img onclick="window.location.href='https://play.google.com/store/games?hl=id&pli=1'" src="img/google-play.png" alt="Google Play" class="h-12 w-auto">
+                </a>
+                <a href="#" class="block">
+                    <img onclick="window.location.href='https://www.apple.com/id/app-store/'" src="img/app-store.png" alt="App Store" class="h-12 w-auto">
+                </a>
+            </div>
+        </div>
+
+    </div>
+</footer>
 </body>
 </html>
